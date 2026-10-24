@@ -59,4 +59,4 @@ background-blur = true
 window-height = 28
 window-width =86
 window-save-state = never
-custom-shader = ~/dotfiles/ghostty/.config/ghostty/Shaders/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix.glsl
+# custom-shader = ~/dotfiles/ghostty/.config/ghostty/Shaders/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix.glsl
