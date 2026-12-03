@@ -53,10 +53,11 @@ theme = TokyoNight Moon
 
 shell-integration = zsh
 quick-terminal-position = center
-#window-decoration = none
+# window-decoration = none
 background-opacity = 0.85
 background-blur = true
 window-height = 28
 window-width =86
 window-save-state = never
+font-family = "Roboto Mono"
 # custom-shader = ~/dotfiles/ghostty/.config/ghostty/Shaders/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix/crt-shader-with-chromatic-aberration-glow-scanlines-dot-matrix.glsl
