@@ -1,6 +1,8 @@
 # yazi.toml
 [opener]
-edit = [{ run = 'nvim "$@"', block = true, desc = "Edit with Neovim" }]
+edit = [
+  { run = 'nvim %s', block = true, for = "unix" },
+]
 
 [open]
 rules = [
